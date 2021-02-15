@@ -11,3 +11,14 @@
 
 Vous devez vous rendre dans le fichier concerné et l'ouvrir avec par exemple NotePad et surprimer la ligne problématique, en l'occurence la ligne avec l'adresse IP du Pi comme ceci : 
 ![ligneSupprimer](https://user-images.githubusercontent.com/77397124/106800639-b66c1f00-662e-11eb-9837-464b4bceadb8.PNG)
+
+
+# Prérequis
+Dans le boitier de commande d'Anaconda
+
+## Upgrade pip
+`pip --upgrade pip`
+## paramiko
+`pip install paramiko`
+## scp
+`pip install scp`
