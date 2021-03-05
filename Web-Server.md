@@ -70,5 +70,5 @@ To activate those configurations, type the following commands
 
 `sudo pip install numpy`
 
-`sudo pip install opencv-python`
+`sudo python3 -m pip install opencv-python`
 
