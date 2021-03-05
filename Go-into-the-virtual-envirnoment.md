@@ -8,4 +8,4 @@ Once in the virtual environment, we want to install Flask like so
 `sudo pip install Flask`
 
 To get out of the virtual environment, type the following command
-`desactivate`
+`deactivate`
