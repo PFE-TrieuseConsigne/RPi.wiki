@@ -68,4 +68,7 @@ To activate those configurations, type the following commands
 
 `service apache2 restart`
 
+`sudo pip install numpy`
+
+`sudo pip install opencv-python`
 
