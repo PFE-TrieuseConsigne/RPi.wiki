@@ -51,3 +51,21 @@ Once in the virtual environment, we want to install Flask like so
 
 To get out of the virtual environment, type the following command
 `desactivate`
+
+# Configure apache server
+
+`sudo nano /etc/apache2/sites-available/FlaskApp.conf`
+
+To activate those configurations, type the following commands
+
+`sudo a2ensite FlaskApp`
+
+`systemctl apache2 reload`
+
+`cd /var/www/FlaskApp`
+
+`sudo nano flaskapp.wsgi` In this file, the secret key is setup
+
+`service apache2 restart`
+
+
