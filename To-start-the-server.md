@@ -16,5 +16,14 @@ Finally, the script should run like so
 To initiate the previous changes, go to this repo like so:
 
 `cd /var/www/FlaskApp/FlaskApp`
-And then, type down this command:
+And then, type down those commands :
+
 `sudo a2ensite Flaskapp`
+
+`service apache2 reload`
+
+Go the the file :
+
+`sudo nano /var/www/FlaskApp/flaskapp.wsgi`
+
+`service apache2 restart`
